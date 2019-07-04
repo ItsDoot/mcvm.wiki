@@ -6,7 +6,7 @@
 
 ## Integers
 
-`i32.push` - Push a constant 32-bit integer
+`i32.const` - Push a constant 32-bit integer
 
 `i32.add` - Add two 32-bit integers
 
@@ -22,7 +22,7 @@
 
 #
 
-`i64.push` - Push a constant 64-bit integer
+`i64.const` - Push a constant 64-bit integer
 
 `i64.add` - Add two 64-bit integers
 
@@ -38,7 +38,7 @@
 
 ## Floats
 
-`f32.push` - Push a constant 32-bit float
+`f32.const` - Push a constant 32-bit float
 
 `f32.add` - Add two 32-bit floats
 
@@ -54,7 +54,7 @@
 
 #
 
-`f64.push` - Push a constant 64-bit float
+`f64.const` - Push a constant 64-bit float
 
 `f64.add` - Add two 64-bit floats
 
